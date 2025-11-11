@@ -1,0 +1,12 @@
+{
+  "name": "personal-finance-tracker-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static frontend for the personal finance tracker.",
+  "scripts": {
+    "start": "lite-server --baseDir=public"
+  },
+  "devDependencies": {
+    "lite-server": "^2.7.2"
+  }
+}
